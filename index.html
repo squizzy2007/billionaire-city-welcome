@@ -1,1 +1,190 @@
 
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BILLIONAIRE CITY — Discover. Create. Play.</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#080c14;color:#f4f5f8;font-family:Arial,sans-serif;line-height:1.65}
+header{padding:18px 6%;border-bottom:1px solid #ffffff15;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;letter-spacing:2px;color:#e6c17b}
+small,.muted{color:#a2adbd}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;padding:8%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#59452655,transparent 60%),linear-gradient(160deg,#080c14,#172333)}
+.hero>*{position:relative;z-index:2}
+.eyebrow{color:#e6c17b;letter-spacing:4px;font-size:11px;font-weight:bold}
+h1{font-size:clamp(40px,9vw,100px);line-height:.95;letter-spacing:-2px;margin:25px 0}
+.gold{color:#e6c17b}
+.hero p{max-width:550px;font-size:19px;color:#c2cad5}
+.skyline{position:absolute;bottom:0;left:0;width:100%;height:42%;display:flex;align-items:flex-end;gap:6px;opacity:.32;z-index:0}
+.building{flex:1;background:repeating-linear-gradient(0deg,transparent 0 12px,#d7ae6540 13px 15px),repeating-linear-gradient(90deg,#101b2b 0 9px,#344255 10px 12px);border-top:2px solid #c9a465}
+.btn,button{display:inline-block;background:#e6c17b;color:#111722;border:0;border-radius:8px;padding:14px 22px;font-weight:bold;text-decoration:none;cursor:pointer;font-size:15px}
+.btn{align-self:flex-start}
+section{max-width:1100px;margin:auto;padding:65px 6%}
+h2{font-size:clamp(28px,5vw,48px);line-height:1.15;margin:12px 0 25px}
+h3{margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#111925;border:1px solid #ffffff13;border-radius:16px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#e6c17b}
+.emoji{font-size:34px}
+.card p{color:#aeb9c8}
+.num{font-size:32px;font-weight:900;color:#e6c17b}
+.band{background:#111925;border-block:1px solid #ffffff10}
+select,input,textarea{width:100%;padding:14px;background:#080c14;border:1px solid #344052;border-radius:8px;color:white;font:inherit;margin:8px 0 16px}
+textarea{min-height:150px;resize:vertical}
+.result{padding:20px;border-left:3px solid #e6c17b;background:#e6c17b0b;margin-top:20px}
+footer{text-align:center;padding:40px;color:#8693a6;border-top:1px solid #ffffff15;font-size:12px;letter-spacing:2px}
+.reveal{animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BC / STUDIO</div>
+<small>PROJECT VISION 2026</small>
+</header>
+
+<div class="hero">
+<div class="skyline" id="skyline"></div>
+<div class="eyebrow reveal">AN ORIGINAL ROBLOX EXPERIENCE</div>
+<h1 class="reveal">BILLIONAIRE<br><span class="gold">CITY.</span></h1>
+<p class="reveal">Місто, у якому кожен може почати з нуля, знайти власний шлях і побудувати свою імперію.</p>
+<a class="btn" href="#world">Дослідити проєкт →</a>
+</div>
+
+<section id="world">
+<div class="eyebrow">01 / THE WORLD</div>
+<h2>Більше, ніж просто гра.</h2>
+<p class="muted">BILLIONAIRE CITY — симулятор життя, бізнесу та розвитку у відкритому світі Roblox. Ми створюємо місто, у якому рішення гравця формують його історію.</p>
+<div class="grid">
+<div class="card"><div class="emoji">🏙️</div><h3>Живе місто</h3><p>Райони, вулиці, хмарочоси, транспорт, люди та зміна дня і ночі.</p></div>
+<div class="card"><div class="emoji">💼</div><h3>Кар'єра</h3><p>Професії, розвиток навичок, робота та нові можливості.</p></div>
+<div class="card"><div class="emoji">💎</div><h3>Бізнес</h3><p>Власні магазини, ресторани, компанії та управління доходами.</p></div>
+<div class="card"><div class="emoji">🏡</div><h3>Стиль життя</h3><p>Нерухомість, автомобілі, інтер'єри та персоналізація.</p></div>
+<div class="card"><div class="emoji">🎡</div><h3>Розваги</h3><p>Події, парки, зустрічі, змагання та спільні пригоди.</p></div>
+<div class="card"><div class="emoji">🌐</div><h3>Спільнота</h3><p>Взаємодія між гравцями та світ, який розвивається разом із ними.</p></div>
+</div>
+<p class="muted">Це загальна концепція гри. Частина механік уже розробляється, інші заплановані на майбутнє.</p>
+</section>
+
+<div class="band">
+<section>
+<div class="eyebrow">02 / DEVELOPMENT</div>
+<h2>Як народжуються ігри?</h2>
+<p>Не обов'язково бути програмістом, щоб почати створювати. Найважливіше — цікавість, фантазія та бажання вчитися.</p>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Ідея</h3><p>Придумуємо щось цікаве для гравців. Наприклад, власну кав'ярню.</p></div>
+<div class="card"><div class="num">02</div><h3>Концепція</h3><p>Разом із AI продумуємо дизайн, правила, ціни та ігрові механіки.</p></div>
+<div class="card"><div class="num">03</div><h3>Створення</h3><p>Реалізуємо прототип у Roblox Studio, використовуючи Luau та AI-інструменти.</p></div>
+<div class="card"><div class="num">04</div><h3>Тестування</h3><p>Заходимо в гру, перевіряємо результат, виправляємо помилки та покращуємо.</p></div>
+</div>
+</section>
+</div>
+
+<section>
+<div class="eyebrow">03 / INTERACTIVE LAB</div>
+<h2>Створи свій перший бізнес.</h2>
+<p class="muted">Спробуй себе в ролі ігрового дизайнера. Це простий інтерактивний прототип, а не справжня економіка гри.</p>
+<div class="card">
+<label>Тип бізнесу</label>
+<select id="type">
+<option>Кав'ярня</option>
+<option>Магазин одягу</option>
+<option>Салон краси</option>
+<option>Ресторан</option>
+<option>Автосалон</option>
+<option>Власна ідея</option>
+</select>
+<label>Назва закладу</label>
+<input id="name" placeholder="Наприклад, Golden Coffee">
+<label>Стиль</label>
+<select id="style">
+<option>Преміальний</option>
+<option>Мінімалістичний</option>
+<option>Затишний</option>
+<option>Футуристичний</option>
+</select>
+<button onclick="createBusiness()">Створити концепцію →</button>
+<div class="result" id="result">Твоя концепція з'явиться тут.</div>
+</div>
+</section>
+
+<div class="band">
+<section>
+<div class="eyebrow">04 / OUR TECHNOLOGY</div>
+<h2>Інструменти творчості.</h2>
+<div class="grid">
+<div class="card"><h3>Roblox Studio</h3><p>Створюємо світ, будівлі, предмети та інтерактивні механіки.</p></div>
+<div class="card"><h3>Artificial Intelligence</h3><p>ChatGPT, Claude та Codex допомагають планувати, програмувати й знаходити рішення.</p></div>
+<div class="card"><h3>OMEGA BRAIN</h3><p>Спільна база знань, документації та досвіду розробки.</p></div>
+</div>
+</section>
+</div>
+
+<section>
+<div class="eyebrow">05 / IDEA LAB</div>
+<h2>Майбутнє міста починається з ідеї.</h2>
+<p>Уяви, що ти вперше заходиш у BILLIONAIRE CITY. Що зробить цей світ незабутнім саме для тебе?</p>
+<div class="grid">
+<div class="card"><h3>Що створити?</h3><p>Новий бізнес, район, професію, розвагу або незвичайну механіку.</p></div>
+<div class="card"><h3>Чому це цікаво?</h3><p>Що гравці отримають від цієї ідеї? Чому захочуть повертатися?</p></div>
+<div class="card"><h3>Як це виглядає?</h3><p>Атмосфера, кольори, архітектура, персонажі та можливості.</p></div>
+</div>
+<div class="card" style="margin-top:20px">
+<h3>Твій простір для ідей</h3>
+<p class="muted">Запиши 3–5 пропозицій для наступного командного обговорення.</p>
+<textarea id="ideas" placeholder="1. Моя перша ідея..."></textarea>
+<button onclick="saveIdeas()">Зберегти ідеї</button>
+<p id="status" class="muted"></p>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="eyebrow">THE NEXT CHAPTER</div>
+<h2>Discover. <span class="gold">Create.</span> Play.</h2>
+<p class="muted">Ми створюємо світ, у якому фантазія стає реальністю. Кожна велика гра починається з маленької ідеї.</p>
+<a class="btn" href="#world">Повернутися до початку ↑</a>
+</section>
+<footer>BILLIONAIRE CITY / INDEPENDENT GAME PROJECT / 2026</footer>
+
+<script>
+const skyline=document.getElementById('skyline');
+for(let i=0;i<26;i++){
+ const b=document.createElement('div');
+ b.className='building';
+ b.style.height=(20+(i*37)%80)+'%';
+ skyline.appendChild(b);
+}
+function createBusiness(){
+ const type=document.getElementById('type').value;
+ const name=document.getElementById('name').value.trim()||'New Business';
+ const style=document.getElementById('style').value;
+ document.getElementById('result').textContent=
+ name+' — '+type+'. Стиль: '+style+'. Наступний крок: придумати інтер’єр, послуги, ціни та причину, чому гравці оберуть саме цей заклад.';
+}
+const ideas=document.getElementById('ideas');
+try{ideas.value=localStorage.getItem('bc_ideas')||''}catch(e){}
+ideas.addEventListener('input',()=>{
+ try{localStorage.setItem('bc_ideas',ideas.value)}catch(e){}
+});
+function saveIdeas(){
+ if(!ideas.value.trim()){
+ document.getElementById('status').textContent='Спочатку запиши свою ідею.';
+ return;
+ }
+ const blob=new Blob([ideas.value],{type:'text/plain;charset=utf-8'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download='BILLIONAIRE_CITY_IDEAS.txt';
+ a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+ document.getElementById('status').textContent='Файл підготовлено до завантаження. Його можна надіслати команді.';
+}
+</script>
+</body>
+</html>
